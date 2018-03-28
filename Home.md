@@ -1,4 +1,5 @@
 Welcome to the EC-Framework wiki!
+Please Note that the wiki is in progress!
 
 If you are new to the framework, this is the perfect place to learn more!
 
